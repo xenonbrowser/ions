@@ -8,3 +8,11 @@ The browser will apply only supported operations that people choose on their dev
 data, with all executable behavior maintained in the browser repository.
 
 See [the testing guide](docs/testing.md) for local checks.
+
+## License
+
+The software in this repository is licensed under the
+[GNU Affero General Public License, version 3 only](LICENSE) (`AGPL-3.0-only`).
+
+Under section 7(e), we grant no trademark rights in Xenon names or logos through this license.
+Independent brand artwork and third-party materials retain their own terms.
